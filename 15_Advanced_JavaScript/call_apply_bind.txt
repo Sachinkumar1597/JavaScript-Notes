@@ -1,0 +1,13 @@
+call, apply, bind in JavaScript
+
+call definition:
+call is used to invoke a function with a specific this value and arguments passed individually.
+
+apply definition:
+apply is similar to call but arguments are passed as an array.
+
+bind definition:
+bind returns a new function with this value permanently fixed.
+
+Why call, apply, bind are needed:
+They allow reuse of functions across different objects.

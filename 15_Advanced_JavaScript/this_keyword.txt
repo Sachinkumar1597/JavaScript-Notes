@@ -1,0 +1,19 @@
+this keyword in JavaScript
+
+this definition:
+The this keyword refers to the object that is currently executing the function.
+
+Why this is important:
+this allows functions to work with different objects dynamically.
+
+this in global scope definition:
+In global scope, this refers to the window object in browsers.
+
+this inside object method definition:
+Inside an object method, this refers to the object that owns the method.
+
+this inside regular function definition:
+Inside a regular function, this refers to the global object.
+
+this inside arrow function definition:
+Arrow functions do not have their own this and inherit it from their surrounding scope.

@@ -1,0 +1,46 @@
+DOM in JavaScript
+
+DOM definition:
+DOM stands for Document Object Model and represents the HTML page as a tree of objects.
+
+Why DOM is needed:
+DOM allows JavaScript to access, modify, add, or remove HTML elements dynamically.
+
+Document definition:
+The document object represents the entire HTML page.
+
+Node definition:
+A node is any item in the DOM tree such as elements, text, or comments.
+
+Element node definition:
+An element node represents an HTML tag.
+
+Text node definition:
+A text node represents the text inside an HTML element.
+
+DOM tree definition:
+DOM tree is a hierarchical structure where HTML elements are arranged as parent and child nodes.
+
+Parent node definition:
+A parent node is an element that contains other elements or text.
+
+Child node definition:
+A child node is an element or text that exists inside a parent element.
+
+childNodes definition:
+childNodes returns all child nodes including element nodes, text nodes, and comment nodes.
+
+children definition:
+children returns only element nodes inside a parent element.
+
+Difference between childNodes and children:
+childNodes includes text like spaces and new lines, but children includes only HTML elements.
+
+Selecting elements definition:
+DOM elements are selected using methods like getElementById or querySelector.
+
+DOM manipulation definition:
+DOM manipulation means changing content, style, or structure of HTML using JavaScript.
+
+Event definition:
+An event is an action performed by the user like click or input.

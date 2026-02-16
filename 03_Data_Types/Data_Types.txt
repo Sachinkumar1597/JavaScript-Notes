@@ -1,0 +1,38 @@
+Data Types in JavaScript
+
+Data type definition:
+A data type defines the kind of value a variable can store.
+
+JavaScript data types are divided into:
+Primitive data types
+Non-primitive data types
+
+Primitive data types definition:
+Primitive data types store single simple values.
+
+Number definition:
+Number type is used to store numeric values like price, age, or quantity.
+
+String definition:
+String type is used to store text data like names, messages, or emails.
+
+Boolean definition:
+Boolean type is used to store true or false values.
+
+Undefined definition:
+Undefined means a variable is declared but no value is assigned.
+
+Null definition:
+Null represents an intentionally empty or missing value.
+
+Non-primitive data types definition:
+Non-primitive data types store multiple values or complex data.
+
+Object definition:
+Object type is used to store related data in key-value pairs.
+
+Array definition:
+Array type is used to store multiple values in a single variable.
+
+Function definition:
+Function type is used to store reusable logic.

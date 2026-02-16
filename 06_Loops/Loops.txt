@@ -1,0 +1,29 @@
+Loops in JavaScript
+
+Loop definition:
+A loop is used to execute the same block of code repeatedly based on a condition.
+
+Why loops are required:
+Loops reduce code repetition and help process multiple values like users, orders, or records.
+
+Types of loops in JavaScript:
+for loop
+while loop
+do while loop
+for of loop
+for in loop
+
+for loop definition:
+The for loop is used when the number of iterations is known in advance.
+
+while loop definition:
+The while loop executes code as long as a condition is true.
+
+do while loop definition:
+The do while loop executes code at least once before checking the condition.
+
+for of loop definition:
+The for of loop is used to iterate over values of arrays.
+
+for in loop definition:
+The for in loop is used to iterate over keys of an object.

@@ -1,0 +1,31 @@
+Scope in JavaScript
+
+1. What is scope
+Scope decides where a variable can be accessed.
+
+2. Types of scope
+- Global scope
+- Function scope
+- Block scope
+
+3. Global scope
+Variables declared outside any function are global.
+They can be accessed anywhere.
+
+var name="sachin";
+function Trainer(){
+    return "hello"+name
+}
+clg(Trainer())
+
+4. Function scope
+Variables declared using var inside a function
+are accessible only inside that function.
+
+5. Block scope
+Variables declared using let and const inside {}
+are accessible only inside that block.
+
+6. Importance of scope
+Scope avoids variable conflicts
+Scope helps in memory management

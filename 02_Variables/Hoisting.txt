@@ -1,0 +1,25 @@
+Hoisting in JavaScript
+
+1. What is hoisting
+Hoisting is the process where JavaScript moves
+variable and function declarations to the top
+of their scope before code execution.
+
+2. Hoisting with var
+var is hoisted and initialized with undefined.
+
+3. Hoisting with let
+let is hoisted but not initialized.
+Accessing before declaration causes error.
+
+4. Hoisting with const
+const behaves same as let in hoisting
+but requires initialization.
+
+5. Function hoisting
+Function declarations are fully hoisted.
+Function expressions are not hoisted.
+
+console.log(age) // nothing
+var age = 20
+console.log(age) // 20

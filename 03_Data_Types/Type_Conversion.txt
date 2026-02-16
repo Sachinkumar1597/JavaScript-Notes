@@ -1,0 +1,14 @@
+Type Conversion in JavaScript
+
+Type conversion definition:
+Type conversion is the process of changing a value from one data type to another.
+
+JavaScript supports two types of conversion:
+Implicit type conversion
+Explicit type conversion
+
+Implicit type conversion definition:
+Implicit type conversion happens automatically by JavaScript during operations.
+
+Explicit type conversion definition:
+Explicit type conversion is done manually by the developer using functions.

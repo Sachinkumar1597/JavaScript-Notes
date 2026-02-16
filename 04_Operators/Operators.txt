@@ -1,0 +1,11 @@
+Operators in JavaScript
+
+Operator definition:
+An operator is a symbol used to perform operations on values.
+
+Types of operators:
+Arithmetic
+Assignment
+Comparison
+Logical 
+Ternary 

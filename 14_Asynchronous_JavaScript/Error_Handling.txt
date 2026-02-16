@@ -1,0 +1,31 @@
+Error Handling in JavaScript
+
+Error definition:
+An error is a problem that occurs during program execution and stops normal flow.
+
+Why error handling is needed:
+Error handling prevents application crashes and allows graceful recovery.
+
+try block definition:
+The try block contains code that may cause an error.
+
+catch block definition:
+The catch block handles the error that occurs in the try block.
+
+finally block definition:
+The finally block executes whether an error occurs or not.
+
+Error object definition:
+The Error object contains information about the error message and type.
+
+throw definition:
+throw is used to create a custom error manually.
+
+Runtime error definition:
+A runtime error occurs while the program is running.
+
+Logical error definition:
+A logical error occurs when code runs but produces incorrect output.
+
+Error handling in async definition:
+Async error handling manages errors in asynchronous operations using try catch or catch().

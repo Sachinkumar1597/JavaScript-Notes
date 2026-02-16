@@ -1,0 +1,21 @@
+Mini Project: User Dashboard Loader
+
+Project definition:
+This project demonstrates how asynchronous JavaScript works using Promises, async/await, and the Event Loop.
+
+Project scenario:
+A user logs in, authentication happens, user data is fetched, and dashboard loads without blocking the UI.
+
+Why async is used:
+Network requests and data loading take time and should not block execution.
+
+Why Event Loop is involved:
+The Event Loop decides when async operations are executed after synchronous code.
+
+Concepts covered:
+Synchronous execution
+Promises
+async and await
+Microtask queue
+Callback queue
+Event Loop execution order

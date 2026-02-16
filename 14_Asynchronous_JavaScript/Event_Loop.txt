@@ -1,0 +1,34 @@
+Event Loop in JavaScript
+
+Event Loop definition:
+The Event Loop is a mechanism that decides how and when asynchronous code is executed.
+
+Why Event Loop is needed:
+The Event Loop allows JavaScript to handle asynchronous operations while remaining single-threaded.
+
+JavaScript engine definition:
+The JavaScript engine executes code and manages memory.
+
+Call stack definition:
+The call stack is where JavaScript keeps track of function execution.
+
+Blocking definition:
+Blocking happens when a task occupies the call stack and prevents other code from running.
+
+Web APIs definition:
+Web APIs handle asynchronous operations like timers, DOM events, and network requests.
+
+Callback queue definition:
+The callback queue stores callbacks waiting to be executed.
+
+Microtask queue definition:
+The microtask queue stores promise-related callbacks.
+
+Event Loop role definition:
+The Event Loop continuously checks the call stack and queues to manage execution order.
+
+Execution priority definition:
+Microtasks are executed before callbacks from the callback queue.
+
+Execution flow summary:
+Call stack executes synchronous code first, then microtasks, then callback queue tasks.

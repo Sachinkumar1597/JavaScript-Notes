@@ -1,0 +1,37 @@
+Variables in JavaScript
+
+1. What is a variable
+A variable is a container used to store data in memory.
+
+JavaScript provides three ways to declare variables:
+var, let, const
+
+2. var
+- Introduced in old JavaScript
+- Function scoped 
+- Can be redeclared
+- Can be reassigned
+- Hoisted with undefined value
+
+3. let
+- Introduced in ES6
+- Block scoped
+- Cannot be redeclared in same scope
+- Can be reassigned
+- Hoisted but not initialized
+
+4. const
+- Introduced in ES6
+- Block scoped
+- Cannot be redeclared
+- Cannot be reassigned
+- Value must be assigned at declaration
+
+5. When to use
+Use const by default
+Use let when value needs to change
+Avoid var in modern JavaScript
+
+6. Summary
+var has scope and hoisting issues
+let and const are safer and predictable

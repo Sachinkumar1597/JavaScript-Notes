@@ -1,0 +1,52 @@
+Math and Date in JavaScript
+
+Math object definition:
+The Math object provides built-in methods to perform mathematical operations.
+
+Why Math object is needed:
+The Math object is used for calculations like rounding, random values, and comparisons.
+
+Date object definition:
+The Date object is used to work with dates and time.
+
+Why Date object is needed:
+The Date object is used to manage current time, timestamps, and date-based logic.
+
+Math.round definition:
+Math.round rounds a number to the nearest integer.
+
+Math.floor definition:
+Math.floor rounds a number down to the nearest integer.
+
+Math.ceil definition:
+Math.ceil rounds a number up to the nearest integer.
+
+Math.random definition:
+Math.random generates a random number between 0 and 1.
+
+Math.max definition:
+Math.max returns the highest value from given numbers.
+
+Math.min definition:
+Math.min returns the lowest value from given numbers.
+
+Date creation definition:
+A Date object is created using the new Date() constructor.
+
+getFullYear definition:
+getFullYear returns the current year from a date.
+
+getMonth definition:
+getMonth returns the month index starting from 0.
+
+getDate definition:
+getDate returns the day of the month.
+
+getDay definition:
+getDay returns the day of the week starting from Sunday.
+
+getHours definition:
+getHours returns the current hour.
+
+getMinutes definition:
+getMinutes returns the current minutes.

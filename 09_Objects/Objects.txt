@@ -1,0 +1,43 @@
+Objects in JavaScript
+
+Object definition:
+An object is a data structure used to store related data in key-value pairs.
+
+Why objects are needed:
+Objects are used to represent real-world entities like users, products, orders, or applications.
+
+Object structure explanation:
+In an object, keys represent property names and values represent actual data.
+
+Key definition:
+A key is the name used to identify a value inside an object.
+
+Value definition:
+A value is the data associated with a key in an object.
+
+Object creation definition:
+Objects are created using curly braces {}.
+
+Accessing object data definition:
+Object properties can be accessed using dot notation or bracket notation.
+
+Updating object data definition:
+Object values can be updated by assigning a new value to an existing key.
+
+Adding new property definition:
+New properties can be added dynamically to an object.
+
+Deleting property definition:
+Object properties can be removed using the delete keyword.
+
+Object method definition:
+A method is a function stored inside an object.
+
+this keyword definition:
+The this keyword refers to the current object.
+
+Nested object definition:
+A nested object is an object inside another object.
+
+Object iteration definition:
+Object iteration is the process of accessing all keys and values of an object one by one.

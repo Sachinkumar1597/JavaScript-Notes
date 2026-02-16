@@ -1,0 +1,51 @@
+Events in JavaScript
+
+Event definition:
+An event is an action triggered by the user or browser on a web page.
+
+Why events are needed:
+Events allow JavaScript to respond to user interactions dynamically.
+
+Event types definition:
+Event types represent different user actions like click, input, submit, or load.
+
+Click event definition:
+Click event occurs when a user clicks on an element.
+
+Input event definition:
+Input event occurs when a user types into an input field.
+
+Change event definition:
+Change event occurs when input value is changed and focus is lost.
+
+Submit event definition:
+Submit event occurs when a form is submitted.
+
+Load event definition:
+Load event occurs when the page is fully loaded.
+
+Event handler definition:
+An event handler is a function that executes when an event occurs.
+
+addEventListener definition:
+addEventListener is used to attach an event handler to an element.
+
+Event object definition:
+The event object contains information about the event.
+
+target definition:
+event.target refers to the element that triggered the event.
+
+preventDefault definition:
+preventDefault stops the default browser behavior.
+
+Event bubbling definition:
+Event bubbling is the process where an event moves from child to parent.
+Bottom - Top Approach
+
+Event capturing definition:
+Event capturing is the process where an event moves from parent to child.
+Top - Bottom Approach
+
+stopPropagation definition:
+stopPropagation stops the event from moving further in the DOM tree.

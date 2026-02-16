@@ -1,0 +1,44 @@
+Arrays in JavaScript
+
+Array definition:
+An array is a data structure used to store multiple values in a single variable.
+
+Why arrays are needed:
+Arrays are used to manage collections of data like users, products, orders, or marks.
+
+Array characteristics:
+Arrays are indexed
+Index starts from 0 and ends with n - 1
+Arrays are dynamic in size
+Arrays can store mixed data types
+
+Array creation:
+Arrays can be created using square brackets [].
+
+Array length definition:
+The length property returns the total number of elements in an array.
+
+Accessing array elements:
+Array elements are accessed using index positions.
+
+Updating array elements:
+Array values can be updated using index assignment.
+
+Array methods definition:
+Array methods are built-in functions used to manipulate array data.
+
+Common array methods:
+push, pop, shift, unshift
+map -> map is used to create a new array by modifying each element of an existing array.
+filter -> filter is used to create a new array by selecting elements that satisfy a condition.
+reduce -> reduce is used to combine all elements of an array into a single value.
+find, includes
+slice, splice
+
+Iteration definition:
+Iteration means accessing array elements one by one.
+
+Common array iteration techniques:
+for loop
+for of loop
+forEach method -> forEach is used to execute a function once for each element in an array.

@@ -1,0 +1,16 @@
+Conditional Statements in JavaScript
+
+Conditional statement definition:
+A conditional statement is used to execute code based on a condition.
+
+if statement definition:
+The if statement executes code when a condition is true.
+
+if else statement definition:
+The if else statement executes one block when condition is true and another when false.
+
+else if statement definition:
+The else if statement checks multiple conditions in sequence.
+
+switch statement definition:
+The switch statement selects execution based on matching case values.

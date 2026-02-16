@@ -1,0 +1,53 @@
+Asynchronous JavaScript
+
+Asynchronous definition:
+Asynchronous JavaScript allows tasks to run without blocking the main execution flow.
+
+Why asynchronous programming is needed:
+Asynchronous programming is needed to handle time-consuming tasks like API calls, file loading, and timers.
+
+Synchronous definition:
+Synchronous code executes line by line and blocks the next operation until the current one finishes.
+
+Asynchronous definition (technical):
+Asynchronous code allows long-running tasks to execute in the background.
+
+JavaScript nature definition:
+JavaScript is single-threaded, meaning it executes one task at a time.
+
+Blocking definition:
+Blocking means stopping execution until a task is completed.
+
+Non-blocking definition:
+Non-blocking allows other code to run while a task is being processed.
+
+setTimeout definition:
+setTimeout executes code after a specified delay.
+
+setInterval definition:
+setInterval executes code repeatedly after a fixed interval.
+
+Callback definition:
+A callback is a function passed to another function to be executed later.
+
+Promise definition:
+A Promise represents the result of an asynchronous operation.
+Object that represents the result of an async operation
+
+3 states
+pending -> operation is still running - Placed Order
+fulfilled -> operation completed successfully - Food delivered
+Rejected -> operation failed - Order canceled
+
+
+Promise states definition:
+A promise can be pending, fulfilled, or rejected.
+
+async function definition:
+An async function always returns a promise.
+
+await keyword definition:
+await pauses execution until a promise is resolved or rejected.
+
+Fetch API definition:
+Fetch API is used to make asynchronous HTTP requests.

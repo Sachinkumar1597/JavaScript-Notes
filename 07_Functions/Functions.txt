@@ -1,0 +1,32 @@
+Functions in JavaScript
+
+Function definition:
+A function is a reusable block of code designed to perform a specific task.
+
+
+Why functions are needed:
+Functions help avoid repeated code, improve readability, and manage application logic.
+
+Function declaration definition:
+A function declaration defines a named function that can be called before or after its definition.
+
+Function expression definition:
+A function expression stores a function inside a variable and is executed only after assignment.
+
+Arrow function definition:
+An arrow function is a shorter syntax for writing functions and is commonly used in modern JavaScript.
+
+Parameters definition:
+Parameters are input values passed to a function to work with dynamic data.
+
+Return statement definition:
+The return statement sends a result back from a function to where it was called.
+
+Callback function definition:
+A callback function is a function passed as an argument to another function.
+
+Higher-order function definition:
+A higher-order function is a function that accepts another function as an argument or returns a function.
+
+IIFE definition:
+IIFE is a function that runs immediately after it is defined.

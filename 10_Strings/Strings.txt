@@ -1,0 +1,25 @@
+Strings in JavaScript
+
+String definition:
+A string is a data type used to store text data.
+
+Why strings are needed:
+Strings are used to handle names, messages, emails, passwords, and user input.
+
+String creation definition:
+Strings can be created using single quotes, double quotes, or backticks.
+
+String length definition:
+The length property returns the total number of characters in a string.
+
+String immutability definition:
+Strings are immutable, meaning their values cannot be changed directly.
+
+Common string methods definition:
+String methods are built-in functions used to manipulate text data.
+
+Template literal definition:
+Template literals allow embedding variables and expressions inside strings.
+
+String comparison definition:
+String comparison checks whether two text values are equal or not.
